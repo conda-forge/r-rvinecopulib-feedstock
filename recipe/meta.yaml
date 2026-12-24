@@ -3,7 +3,7 @@
 
 package:
   name: r-rvinecopulib
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 64d7b9ed32ea613992833f93c074f0ed3f2fc152136c4b3992e4f5024bd92fa2
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
